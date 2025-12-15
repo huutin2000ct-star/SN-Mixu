@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thiệp Chúc Mừng Sinh Nhật</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Baloo 2', cursive;
+      background: #ffe6f2;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      padding: 40px;
+      max-width: 800px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      z-index: 2;
+    }
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 60px;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #ff4d8d, #ff9bd2, #fec46f, #9be7ff, #ff4d8d);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 3s linear infinite, zoomIn 2.5s ease forwards;
+    }
+    p {
+      font-size: 26px;
+      color: #333;
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeUp 1.5s ease forwards;
+      animation-delay: 1s;
+    }
+    @keyframes gradientMove {
+      0% {background-position: 0%;}
+      100% {background-position: 100%;}
+    }
+    @keyframes zoomIn {
+      from {transform: scale(0.8); opacity:0;}
+      to {transform: scale(1); opacity:1;}
+    }
+    @keyframes fadeUp {
+      from {opacity:0; transform: translateY(20px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+    /* Trái tim nền */
+    .bg-heart {
+      position: absolute;
+      color: #ff99cc;
+      font-size: 40px;
+      animation: bgFloat 10s linear infinite;
+      opacity: 0.6;
+      z-index: 1;
+    }
+    .bg-heart:nth-child(1){left:5%; top:80%; animation-delay:0s}
+    .bg-heart:nth-child(2){left:20%; top:90%; animation-delay:2s}
+    .bg-heart:nth-child(3){left:50%; top:85%; animation-delay:4s}
+    .bg-heart:nth-child(4){left:70%; top:95%; animation-delay:6s}
+    .bg-heart:nth-child(5){left:90%; top:88%; animation-delay:8s}
+    @keyframes bgFloat {
+      0% {transform: translateY(0); opacity:0;}
+      20% {opacity:0.6;}
+      50% {transform: translateY(-200px);}
+      100% {transform: translateY(-400px); opacity:0;}
+    }
+    /* Ảnh bay phía sau nền */
+    .fly {
+      position: absolute;
+      bottom: 20px;
+      left: -220px;
+      animation: flyLR 5s linear infinite;
+      z-index: 1;
+    }
+    .fly img {
+      width: 150px;
+      height: 180px;
+      border-radius: 15px;
+      border: 4px solid #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .fly:nth-child(6){animation-delay:0s; bottom:15%}
+    .fly:nth-child(7){animation-delay:1s; bottom:35%}
+    .fly:nth-child(8){animation-delay:2s; bottom:55%}
+    .fly:nth-child(9){animation-delay:3s; bottom:25%}
+    .fly:nth-child(10){animation-delay:4s; bottom:45%}
+    @keyframes flyLR {
+      0%   {transform: translateX(0); opacity:0;}
+      10%  {opacity:1;}
+      50%  {transform: translateX(60vw);}
+      90%  {opacity:1;}
+      100% {transform: translateX(100vw); opacity:0;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Trái tim nền -->
+  <div class="bg-heart">❤</div>
+  <div class="bg-heart">❤</div>
+  <div class="bg-heart">❤</div>
+  <div class="bg-heart">❤</div>
+  <div class="bg-heart">❤</div>
+
+  <!-- Ảnh bay phía sau nền -->
+  <div class="fly"><img src="Screenshot 2025-12-15 002508.png" alt="Ảnh 1"></div>
+  <div class="fly"><img src="Screenshot 2025-12-15 001104.png" alt="Ảnh 2"></div>
+  <div class="fly"><img src="Screenshot 2025-12-15 001051.png" alt="Ảnh 3"></div>
+  <div class="fly"><img src="Screenshot 2025-12-15 000858.png" alt="Ảnh 4"></div>
+  <div class="fly"><img src="Screenshot 2025-12-14 235147.png" alt="Ảnh 5"></div>
+
+  <div class="card">
+    <h1>Chúc Mừng Sinh Nhật 🎉🎂
+           Mỹ Xuân
+    </h1>
+    <p>Chúc 🌸Xuân(Mixu)🌸 luôn vui vẻ, hạnh phúc và mọi điều tốt đẹp nhất sẽ đến trong năm nay và cả mai sau! ❤️</p>
+    <p>YOU'RE NUMBER ONE 💞💌♈</p>
+    <p>Cố gắng lên nhá người đẹp --Mãi IU❤️--</p>
+    <div style="font-size:70px; margin-top:20px;">🎂</div>
+  </div>
+</body>
+</html>
